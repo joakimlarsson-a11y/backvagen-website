@@ -17,11 +17,11 @@ I vårt sophus slänger vi **endast hushållssopor och matavfall** — grön tun
 - Fyll inte ett redan fullt kärl (överfyllt kärl = straffavgift)
 - Släng inte återvinning, byggavfall eller andra grovsopor
 
-## Grön tunna (hushållsavfall)
+### Grön tunna (hushållsavfall)
 
 Blöja, binda, tops · Tampong, kondom · Kuvert, post-it-lapp · Papper med klister, vax, laminerat · Strö från djurburar · Glasspinne, tandpetare · Tandborste · Disktrasa · Dammsugarpåse · Fimp och snus · Tuggummi · Ljusstump · CD/DVD-skiva
 
-## Brun tunna (matavfall)
+### Brun tunna (matavfall)
 
 Matrester · Kött- och fiskben · Skal från ägg, apelsin och liknande · Te, tepåse (utan etikett och häftklammer) · Kaffesump och filter · Rester från snittblommor (inte jord och krukväxter) · Popcorn, godis, choklad (inte tuggummi) · Fallfrukt — **OBS: endast små mängder i bruna påsar!** Du får inte fylla kärlet med fallfrukt, då blir det för tungt och vi kan inte tömma det. Fallfrukt kan du varje höst lämna på återvinningscentralerna.
 

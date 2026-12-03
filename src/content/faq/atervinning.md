@@ -13,6 +13,6 @@ Vi har två närliggande återvinningsstationer:
 
 På **återvinningscentralen** lämnar du grovsopor och miljöfarligt avfall.
 
-## ÅVC-kort
+### ÅVC-kort
 
 Du passerar in till återvinningscentralen med körkort. Det gäller alla vuxna som är folkbokförda i Kungsbacka och man får 15 fria besök per år och per person. För mer information, se Kungsbacka kommuns hemsida.

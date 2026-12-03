@@ -8,6 +8,6 @@ Den ordinarie föreningsstämman utgör en viktig möjlighet att ta del av och p
 
 Om man inte kan delta på årsstämman kan man utse ombud att delta genom fullmakt. Ombud får bara företräda maximalt en medlem. Endast en person per hushåll har rösträtt på föreningsstämman.
 
-## Styrelsemöte
+### Styrelsemöte
 
 Styrelsen sammanträder normalt sett en gång i månaden, där det blivit praxis att mötas första söndagen i månaden kl. 18:00 och att mötet äger rum i Kvartersstugan. På mötet avhandlas frågor rörande samfällighetens ekonomi, löpande förvaltning och eventuella frågor från medlemmarna. Mötesprotokollet anslås på anslagstavla utanför Kvartersstugan.
