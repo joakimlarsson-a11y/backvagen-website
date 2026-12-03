@@ -21,17 +21,6 @@ const vadIngar = defineCollection({
   }),
 });
 
-const dokument = defineCollection({
-  type: 'content',
-  schema: z.object({
-    title: z.string(),
-    description: z.string().optional(),
-    file: z.string().optional(),
-    date: z.string().optional(),
-    category: z.string().optional(),
-  }),
-});
-
 const faq = defineCollection({
   type: 'content',
   schema: z.object({
@@ -55,7 +44,6 @@ const styrelsen = defineCollection({
 
 export const collections = {
   'vad-ingar': vadIngar,
-  dokument,
   faq,
   styrelsen,
 };
