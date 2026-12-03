@@ -12,9 +12,17 @@ import '@/styles/typography.css';
 interface Props {
   title: string;
   description?: string;
+  /** Preview image for link sharing (Facebook, Messenger, SMS etc.). Site-relative path. */
+  image?: string;
+  imageAlt?: string;
 }
 
-const { title, description } = Astro.props;
+const {
+  title,
+  description,
+  image = '/images/lekplats.jpg',
+  imageAlt = 'Lekplatsen och de gemensamma grönytorna i Bäckvägens samfällighet',
+} = Astro.props;
 const fullTitle = title === 'Bäckvägens Samfällighetsförening'
   ? title
   : `${title} — Bäckvägens Samfällighetsförening`;
@@ -22,6 +30,24 @@ const fullTitle = title === 'Bäckvägens Samfällighetsförening'
 // build.format 'file' yields `/kontakt.html`; canonical URLs use `/kontakt`.
 const pathname = Astro.url.pathname.replace(/(\/index)?\.html$/, '') || '/';
 const canonical = new URL(pathname, Astro.site);
+const imageUrl = new URL(image, Astro.site);
+const isHome = pathname === '/';
+
+const organization = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  name: 'Bäckvägens Samfällighetsförening',
+  url: Astro.site?.href,
+  email: 'styrelsen@asabackvag.se',
+  taxID: '716407-8201',
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: 'Åsa Bäckväg',
+    addressLocality: 'Åsa',
+    addressRegion: 'Kungsbacka',
+    addressCountry: 'SE',
+  },
+};
 ---
 
 <!doctype html>
@@ -33,6 +59,7 @@ const canonical = new URL(pathname, Astro.site);
     <meta name="generator" content={Astro.generator} />
     {description && <meta name="description" content={description} />}
     <link rel="canonical" href={canonical} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <title>{fullTitle}</title>
 
     <meta property="og:type" content="website" />
@@ -41,6 +68,10 @@ const canonical = new URL(pathname, Astro.site);
     {description && <meta property="og:description" content={description} />}
     <meta property="og:url" content={canonical} />
     <meta property="og:locale" content="sv_SE" />
+    <meta property="og:image" content={imageUrl} />
+    <meta property="og:image:alt" content={imageAlt} />
+    <meta name="twitter:card" content="summary_large_image" />
+    {isHome && <script type="application/ld+json" set:html={JSON.stringify(organization)} />}
   </head>
   <body>
     <a href="#main" class="skip-link">Hoppa till huvudinnehåll</a>

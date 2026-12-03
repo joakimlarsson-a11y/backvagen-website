@@ -28,11 +28,14 @@ const breadcrumbs = [
 
 const sidebar = entry.data.sidebar ?? [];
 const hasSidebar = sidebar.length > 0;
+const booking = entry.data.booking;
 ---
 
 <ContentPage
   title={entry.data.title}
   lede={entry.data.lede}
+  image={entry.data.heroImage}
+  imageAlt={entry.data.heroImageAlt}
   kicker={entry.data.kicker}
   breadcrumbs={breadcrumbs}
   sidebar={hasSidebar}
@@ -54,7 +57,33 @@ const hasSidebar = sidebar.length > 0;
     )
   }
 
+  {
+    booking && (
+      <div class:list={['booking-panel', hasSidebar && 'booking-panel--mobile']}>
+        <div>
+          <p class="sb-label">Bokning</p>
+          {booking.text && <p class="booking-panel__text">{booking.text}</p>}
+        </div>
+        <a href={booking.href} class="booking-btn">
+          {booking.label} <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    )
+  }
+
   <Content />
+
+  {
+    hasSidebar && booking && (
+      <Card slot="sidebar" surface="alt" bordered padding="5">
+        <p class="sb-label">Bokning</p>
+        {booking.text && <p class="sb-help">{booking.text}</p>}
+        <a href={booking.href} class="booking-btn booking-btn--block">
+          {booking.label} <span aria-hidden="true">↗</span>
+        </a>
+      </Card>
+    )
+  }
 
   {
     hasSidebar && (
@@ -106,6 +135,68 @@ const hasSidebar = sidebar.length > 0;
     font-size: var(--text-xs);
     color: var(--color-text-muted);
     letter-spacing: 0.03em;
+  }
+
+  .booking-panel {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-4);
+    margin: 0 0 var(--space-8);
+    padding: var(--space-5);
+    background: var(--color-surface-alt);
+    border: 1px solid var(--color-border-soft);
+    border-left: 4px solid var(--color-primary);
+    border-radius: var(--radius-lg);
+  }
+
+  .booking-panel__text {
+    margin: 0;
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+  }
+
+  .booking-panel .sb-label {
+    margin-bottom: var(--space-2);
+  }
+
+  @media (min-width: 900px) {
+    .booking-panel--mobile {
+      display: none;
+    }
+  }
+
+  .booking-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-2);
+    min-height: 48px;
+    padding: 0 var(--space-5);
+    background: var(--color-primary);
+    color: var(--color-text-invert);
+    font-weight: var(--weight-bold);
+    font-size: var(--text-sm);
+    letter-spacing: 0.03em;
+    text-decoration: none;
+    border-radius: var(--radius-md);
+    transition: background var(--transition-fast);
+  }
+
+  .booking-btn:hover,
+  .booking-btn:focus-visible {
+    background: var(--color-primary-hover);
+    color: var(--color-text-invert);
+  }
+
+  .booking-btn:focus-visible {
+    outline: var(--focus-ring-width) solid var(--color-focus);
+    outline-offset: var(--focus-ring-offset);
+  }
+
+  .booking-btn--block {
+    width: 100%;
   }
 
   .sb-label {

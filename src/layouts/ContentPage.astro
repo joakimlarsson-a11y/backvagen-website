@@ -11,6 +11,8 @@ interface Crumb {
 interface Props {
   title: string;
   description?: string;
+  image?: string;
+  imageAlt?: string;
   kicker?: string;
   lede?: string;
   breadcrumbs?: Crumb[];
@@ -20,6 +22,8 @@ interface Props {
 const {
   title,
   description,
+  image,
+  imageAlt,
   kicker,
   lede,
   breadcrumbs,
@@ -27,7 +31,7 @@ const {
 } = Astro.props;
 ---
 
-<Public title={title} description={description ?? lede}>
+<Public title={title} description={description ?? lede} image={image} imageAlt={imageAlt}>
   <section class="sub-hero" aria-labelledby="page-title">
     <Container>
       {breadcrumbs && breadcrumbs.length > 0 && <Breadcrumbs items={breadcrumbs} />}

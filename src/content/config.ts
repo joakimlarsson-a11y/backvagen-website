@@ -10,6 +10,13 @@ const vadIngar = defineCollection({
     heroImage: z.string().optional(),
     heroImageAlt: z.string().optional(),
     heroImageCaption: z.string().optional(),
+    booking: z
+      .object({
+        href: z.string().url(),
+        label: z.string(),
+        text: z.string().optional(),
+      })
+      .optional(),
     sidebar: z
       .array(
         z.object({
