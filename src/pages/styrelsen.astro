@@ -41,21 +41,15 @@ const boardDuties = [
                 <article class="board-card">
                   <div class="board-card__role">{m.role}</div>
                   <h2 class="board-card__name">{m.name}</h2>
-                  <p class="board-card__house">Hus {m.house}</p>
-                  <dl class="board-card__contact">
-                    {m.email && (
+                  {m.house && <p class="board-card__house">Hus {m.house}</p>}
+                  {m.email && (
+                    <dl class="board-card__contact">
                       <div>
                         <dt>E-post</dt>
                         <dd><a href={`mailto:${m.email}`}>{m.email}</a></dd>
                       </div>
-                    )}
-                    {m.phone && (
-                      <div>
-                        <dt>Telefon</dt>
-                        <dd><a href={`tel:${m.phone.replace(/[^+\d]/g, '')}`}>{m.phone}</a></dd>
-                      </div>
-                    )}
-                  </dl>
+                    </dl>
+                  )}
                 </article>
               </Card>
             </li>
@@ -65,7 +59,7 @@ const boardDuties = [
 
       <section class="board__info">
         <Card surface="alt" bordered padding="6">
-          <h2 style="margin-top:0">Styrelsens uppdrag</h2>
+          <h2>Styrelsens uppdrag</h2>
           <p>
             Styrelsens ledamöter utses genom rullande schema (ordförande,
             sekreterare och kassör kan väljas utanför schemat) vid ordinarie
@@ -77,7 +71,7 @@ const boardDuties = [
         </Card>
 
         <Card surface="alt" bordered padding="6">
-          <h2 style="margin-top:0">Föreningsstämma (årsstämma)</h2>
+          <h2>Föreningsstämma (årsstämma)</h2>
           <p>
             Den ordinarie föreningsstämman utgör en viktig möjlighet att ta del av
             och påverka vad som sker inom samfällighetsföreningen. Motioner ska
@@ -94,7 +88,7 @@ const boardDuties = [
         </Card>
 
         <Card surface="alt" bordered padding="6">
-          <h2 style="margin-top:0">Styrelsemöte</h2>
+          <h2>Styrelsemöte</h2>
           <p>
             Styrelsen sammanträder normalt en gång i månaden, där det blivit
             praxis att mötas första söndagen i månaden kl. 18:00 och att mötet
@@ -140,6 +134,13 @@ const boardDuties = [
     margin-top: var(--space-8);
     display: grid;
     gap: var(--space-4);
+  }
+
+  .board__info :global(h2) {
+    margin: 0 0 var(--space-3);
+    font-size: var(--text-xl);
+    font-weight: var(--weight-bold);
+    line-height: var(--leading-snug);
   }
 
   .board__info :global(ul) {

@@ -3,9 +3,9 @@ title: Kvartersstugan
 kicker: 'VAD INGÅR I OMRÅDET · 01'
 lede: 'Vår kvartersstuga går att hyra som festlokal eller vid övernattning för gäster. Utrustad med kök, soffgrupp, matbord för åtta och fyra sovplatser.'
 order: 1
-heroImage: '/images/placeholders/asa-neighborhood-1.jpg'
-heroImageAlt: 'Bostadshus nära stranden i Åsa'
-heroImageCaption: 'Tillfälligt områdesfoto från Åsa'
+heroImage: '/images/kvartersstugan.jpg'
+heroImageAlt: 'Kvartersstugan, en ljus träbyggnad intill lekplatsen'
+heroImageCaption: 'Kvartersstugan'
 sidebar:
   - label: 'Hyra'
     value: '150 kr/dygn'
@@ -30,7 +30,7 @@ Stugan är utrustad med:
 
 ## Bokning och nyckel
 
-Bokning görs till **styrelsen@asabackvag.se**. För nyckelöverlämning och frågor kring uthyrning ansvarar Ida Storm (85 B), telefon 0707-871894.
+Bokning görs till **styrelsen@asabackvag.se**. För nyckelöverlämning och frågor kring uthyrning ansvarar Ida Storm (85 B), sekreterare@asabackvag.se.
 
 Borttappad nyckel kostar 1 000 kr, då detta kräver att vi måste byta ut lås och samtliga nycklar.
 

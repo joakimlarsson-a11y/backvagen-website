@@ -5,9 +5,9 @@ Följande bilder ska extraheras från `Informationsbrev 2026.pdf` och läggas h�
 | Filnamn | Källa i PDF | Används på |
 |---|---|---|
 | `kvartersstugan.jpg` | Sid 3 — kvartersstugan | `/vad-ingar/kvartersstugan`, landning (ImageStory) |
-| `garage.jpg` | Sid 4 — garage | `/vad-ingar/garage-parkering` |
+| `garage.jpg` ✅ | Föreningens foto från arbetsdag | `/vad-ingar/garage-parkering`, landning |
 | `tvattgaraget.jpg` | Sid 4 — Tvättgaraget / ekonomibyggnad | `/vad-ingar/verktyg` |
-| `lekplats.jpg` | Sid 3 — lekplats | `/vad-ingar/gronytor-lekplats` |
+| `lekplats.jpg` ✅ | Mäklarfoto (Diakrit) | `/vad-ingar/gronytor-lekplats`, landning |
 | `sophus.jpg` | Sid 8 — sophus | `/fragor-och-svar` |
 | `sopkarl.jpg` | Sid 8 — sopkärl | `/fragor-och-svar` |
 | `fastighetskarta.jpg` | Sid 10 — karta över Åsa 1:218 | `/omradet` (valfritt) |
