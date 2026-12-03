@@ -8,7 +8,7 @@ krävs. **Ska du sätta upp hostingen?** Läs [DEPLOY.md](./DEPLOY.md).
 ## Vad det är
 
 En helt statisk webbplats. Varje sida byggs i förväg till vanlig HTML och
-serveras direkt från Cloudflares nät. Det finns ingen server, ingen databas,
+serveras direkt från Vercels nät. Det finns ingen server, ingen databas,
 ingen inloggning och inga hemligheter att hålla reda på — allt innehåll är
 publikt.
 
@@ -17,7 +17,7 @@ publikt.
 - **Astro 5** — statisk sidgenerering
 - **Vanlig CSS med design tokens** — inget CSS-ramverk
 - **Markdown-filer** — allt innehåll ligger i `src/content/`
-- **Cloudflare Pages** — hosting, bygger om automatiskt vid push till `main`
+- **Vercel** — hosting, bygger om automatiskt vid push till `main`
 
 Webbplatsen skickar **noll JavaScript** till besökaren, bortsett från den lilla
 menyknappen i mobilvyn.
@@ -28,7 +28,6 @@ menyknappen i mobilvyn.
 |---|---|
 | `src/content/vad-ingar/` | `/vad-ingar` och undersidor |
 | `src/content/faq/` | `/fragor-och-svar` |
-| `src/content/dokument/` | `/dokument` |
 | `src/content/styrelsen/` | `/styrelsen` |
 
 ## Lokal utveckling

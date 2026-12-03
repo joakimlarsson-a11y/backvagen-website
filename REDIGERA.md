@@ -74,25 +74,6 @@ order: 8
 
 **Ta bort en person:** högerklicka på filen → **Delete**.
 
-### Lägga upp ett nytt dokument (t.ex. ett protokoll)
-
-1. Lägg PDF-filen i mappen `public/pdf/` (dra och släpp den i redigeraren).
-   Finns inte mappen, skapa den.
-2. Skapa en ny fil i `src/content/dokument/`, t.ex. `protokoll-2026-03.md`:
-
-```
----
-title: Protokoll styrelsemöte mars 2026
-description: Beslut om asfaltering och nya sopkärl.
-date: 2026-03-02
-category: Protokoll
-file: /pdf/protokoll-2026-03.pdf
----
-```
-
-`date` skrivs alltid som `ÅÅÅÅ-MM-DD`. Nyaste dokumentet hamnar överst av sig
-självt.
-
 ### Lägga till en fråga under Frågor & svar
 
 Skapa en fil i `src/content/faq/`, t.ex. `parkering.md`:
