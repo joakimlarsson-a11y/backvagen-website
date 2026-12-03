@@ -3,9 +3,9 @@ title: Grönytor & lekplats
 kicker: 'VAD INGÅR I OMRÅDET · 04'
 lede: 'Vår lekplats är utrustad med gungor, klätterställning, sandlåda, lastbil, basketkorg och bänkar. Vi har också grönytor som sköts av medlemmarna tillsammans.'
 order: 4
-heroImage: '/images/placeholders/brataviken.jpg'
-heroImageAlt: 'Sandstrand, hav och småbåtshamn vid Bråtaviken i Åsa'
-heroImageCaption: 'Tillfälligt foto från Bråtaviken i Åsa'
+heroImage: '/images/lekplats.jpg'
+heroImageAlt: 'Lekplatsen med rutschkana och klätterställning, picknickbord och gräsmatta framför radhusen'
+heroImageCaption: 'Lekplatsen. Foto: Diakrit'
 sidebar:
   - label: 'Bollek'
     value: 'Tillåtet till 22:00'
