@@ -22,7 +22,9 @@ const {
 
 // Derive active link from pathname. We read `Astro.url.pathname` lazily so that
 // prerendered pages pass it in explicitly via props when needed.
-const pathname = currentPath ?? Astro.url.pathname;
+// build.format 'file' yields `/kontakt.html`; nav links use `/kontakt`.
+const pathname =
+  (currentPath ?? Astro.url.pathname).replace(/(\/index)?\.html$/, '') || '/';
 
 function isActive(href: string, current: string) {
   if (href === '/') {

@@ -19,7 +19,9 @@ const fullTitle = title === 'Bäckvägens Samfällighetsförening'
   ? title
   : `${title} — Bäckvägens Samfällighetsförening`;
 
-const canonical = new URL(Astro.url.pathname, Astro.site);
+// build.format 'file' yields `/kontakt.html`; canonical URLs use `/kontakt`.
+const pathname = Astro.url.pathname.replace(/(\/index)?\.html$/, '') || '/';
+const canonical = new URL(pathname, Astro.site);
 ---
 
 <!doctype html>
