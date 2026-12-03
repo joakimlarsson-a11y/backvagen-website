@@ -3,6 +3,7 @@ export const prerender = true;
 
 import ContentPage from '@/layouts/ContentPage.astro';
 import Card from '@/components/ui/Card.astro';
+import { BOOKING_URL } from '@/lib/links';
 
 const breadcrumbs = [
   { label: 'Start', href: '/' },
@@ -33,10 +34,17 @@ const breadcrumbs = [
       <li>Felanmälan i kvartersstugan, garage eller på gemensamma ytor</li>
       <li>Frågor från mäklare och spekulanter inför försäljning</li>
       <li>Anmälan om ägarbyte</li>
-      <li>Bokning av kvartersstugan</li>
       <li>Frågor om avgifter eller fakturor (använd helst <a href="mailto:kassor@asabackvag.se">kassor@asabackvag.se</a>)</li>
       <li>Övriga frågor kring samfälligheten</li>
     </ul>
+
+    <h2>Boka kvartersstugan</h2>
+    <p>
+      Kvartersstugan bokar du själv i
+      <a href={BOOKING_URL}>bokningsportalen</a>, där du också ser vilka datum
+      som är lediga. Mer om hyra, nyckel och städning finns på sidan
+      <a href="/vad-ingar/kvartersstugan">Kvartersstugan</a>.
+    </p>
 
     <h2>Vid akuta skador</h2>
     <p>

@@ -6,6 +6,10 @@ order: 1
 heroImage: '/images/kvartersstugan.jpg'
 heroImageAlt: 'Kvartersstugan, en ljus träbyggnad intill lekplatsen'
 heroImageCaption: 'Kvartersstugan'
+booking:
+  href: 'https://kvarterstugan.asabackvag.se/'
+  label: 'Boka kvartersstugan'
+  text: 'Se lediga datum och boka direkt i vår bokningsportal.'
 sidebar:
   - label: 'Hyra'
     value: '150 kr/dygn'
@@ -30,7 +34,7 @@ Stugan är utrustad med:
 
 ## Bokning och nyckel
 
-Bokning görs till **styrelsen@asabackvag.se**. För nyckelöverlämning och frågor kring uthyrning ansvarar Ida Storm (85 B), sekreterare@asabackvag.se.
+Bokning görs i vår [bokningsportal](https://kvarterstugan.asabackvag.se/), där du ser vilka datum som är lediga. För nyckelöverlämning och frågor kring uthyrning ansvarar Ida Storm (85 B), sekreterare@asabackvag.se.
 
 Borttappad nyckel kostar 1 000 kr, då detta kräver att vi måste byta ut lås och samtliga nycklar.
 

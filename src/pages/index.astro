@@ -8,6 +8,7 @@ import ImageStory from '@/components/sections/ImageStory.astro';
 import FeatureTiles from '@/components/sections/FeatureTiles.astro';
 import QuoteSection from '@/components/sections/QuoteSection.astro';
 import CallToAction from '@/components/sections/CallToAction.astro';
+import { BOOKING_URL } from '@/lib/links';
 
 const stats = [
   { value: '47', label: 'Hushåll' },
@@ -21,7 +22,7 @@ const tiles = [
     number: '01',
     kicker: 'Bostad',
     title: 'Kvartersstuga',
-    text: 'Festlokal med kök, soffgrupp och fyra sovplatser. Boka för 150 kr/dygn.',
+    text: 'Festlokal med kök, soffgrupp och fyra sovplatser. Boka online för 150 kr/dygn.',
     href: '/vad-ingar/kvartersstugan',
     image: '/images/kvartersstugan.jpg',
     imageAlt: '',
@@ -76,9 +77,11 @@ const tiles = [
   <ImageStory
     kicker="KVARTERSSTUGAN"
     title="Ett hem utöver ditt eget."
-    text="Festlokal med kök, soffgrupp, matbord för åtta och fyra sovplatser. Boka stugan för 150 kr/dygn för barnkalas eller gäster."
+    text="Festlokal med kök, soffgrupp, matbord för åtta och fyra sovplatser. Boka stugan för 150 kr/dygn för barnkalas eller gäster — lediga datum ser du direkt i bokningsportalen."
     linkLabel="Läs om kvartersstugan"
     linkHref="/vad-ingar/kvartersstugan"
+    secondaryLinkLabel="Boka stugan"
+    secondaryLinkHref={BOOKING_URL}
     image="/images/kvartersstugan.jpg"
     imageAlt="Kvartersstugan, en ljus träbyggnad intill lekplatsen"
     imageCaption="Kvartersstugan"

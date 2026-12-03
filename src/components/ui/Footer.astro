@@ -1,5 +1,6 @@
 ---
 import Container from './Container.astro';
+import { BOOKING_URL } from '@/lib/links';
 
 interface Props {
   orgNumber?: string;
@@ -22,6 +23,8 @@ const {
         <a href={`mailto:${email}`}>{email}</a>
       </p>
       <p class="footer__credits">
+        <a href={BOOKING_URL}>Boka kvartersstugan</a>
+        <span aria-hidden="true"> · </span>
         <a href="/bildkallor">Bildkällor</a>
       </p>
     </div>

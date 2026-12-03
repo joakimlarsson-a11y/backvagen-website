@@ -7,6 +7,8 @@ interface Props {
   text: string;
   linkLabel?: string;
   linkHref?: string;
+  secondaryLinkLabel?: string;
+  secondaryLinkHref?: string;
   image?: string;
   imageAlt?: string;
   imageCaption?: string;
@@ -19,6 +21,8 @@ const {
   text,
   linkLabel,
   linkHref,
+  secondaryLinkLabel,
+  secondaryLinkHref,
   image,
   imageAlt,
   imageCaption,
@@ -50,13 +54,22 @@ const {
         {kicker && <p class="kicker">{kicker}</p>}
         <h2 id="story-title" class="story__title">{title}</h2>
         <p class="story__text">{text}</p>
-        {
-          linkLabel && linkHref && (
-            <a href={linkHref} class="story__link">
-              {linkLabel} <span aria-hidden="true">→</span>
-            </a>
-          )
-        }
+        <div class="story__links">
+          {
+            linkLabel && linkHref && (
+              <a href={linkHref} class="story__link">
+                {linkLabel} <span aria-hidden="true">→</span>
+              </a>
+            )
+          }
+          {
+            secondaryLinkLabel && secondaryLinkHref && (
+              <a href={secondaryLinkHref} class="story__link">
+                {secondaryLinkLabel} <span aria-hidden="true">↗</span>
+              </a>
+            )
+          }
+        </div>
       </div>
     </div>
   </Container>
@@ -114,6 +127,12 @@ const {
     color: var(--color-text);
     margin-bottom: var(--space-5);
     max-width: 52ch;
+  }
+
+  .story__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2) var(--space-6);
   }
 
   .story__link {

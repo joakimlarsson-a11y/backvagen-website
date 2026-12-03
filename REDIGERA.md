@@ -91,6 +91,13 @@ Besöksparkering finns vid infarten. Parkering på gångvägar är inte tillåte
 `category` måste vara en av: `Sophantering`, `Skötsel & underhåll`,
 `Vatten & ledningar`, `Nätverk & el`, `Styrelse & stämma`, `Övrigt`.
 
+### Byta adress till bokningsportalen
+
+Länken till kvartersstugans bokningsportal finns på några ställen. Sök efter
+`kvarterstugan.asabackvag.se` (Ctrl+Shift+F i redigeraren) och byt ut adressen
+överallt. Knappen på stugans sida styrs av fältet `booking` överst i
+`src/content/vad-ingar/kvartersstugan.md`.
+
 ### Ändra text på en vanlig sida
 
 Sidorna ligger i `src/pages/`. Filnamnet motsvarar adressen — `kontakt.astro`
