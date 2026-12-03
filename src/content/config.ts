@@ -35,9 +35,8 @@ const styrelsen = defineCollection({
   schema: z.object({
     role: z.string(),
     name: z.string(),
-    house: z.string(),
+    house: z.string().optional(),
     email: z.string().optional(),
-    phone: z.string().optional(),
     order: z.number(),
   }),
 });

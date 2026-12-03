@@ -41,21 +41,15 @@ const boardDuties = [
                 <article class="board-card">
                   <div class="board-card__role">{m.role}</div>
                   <h2 class="board-card__name">{m.name}</h2>
-                  <p class="board-card__house">Hus {m.house}</p>
-                  <dl class="board-card__contact">
-                    {m.email && (
+                  {m.house && <p class="board-card__house">Hus {m.house}</p>}
+                  {m.email && (
+                    <dl class="board-card__contact">
                       <div>
                         <dt>E-post</dt>
                         <dd><a href={`mailto:${m.email}`}>{m.email}</a></dd>
                       </div>
-                    )}
-                    {m.phone && (
-                      <div>
-                        <dt>Telefon</dt>
-                        <dd><a href={`tel:${m.phone.replace(/[^+\d]/g, '')}`}>{m.phone}</a></dd>
-                      </div>
-                    )}
-                  </dl>
+                    </dl>
+                  )}
                 </article>
               </Card>
             </li>

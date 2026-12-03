@@ -30,7 +30,7 @@ Stugan är utrustad med:
 
 ## Bokning och nyckel
 
-Bokning görs till **styrelsen@asabackvag.se**. För nyckelöverlämning och frågor kring uthyrning ansvarar Ida Storm (85 B), telefon 0707-871894.
+Bokning görs till **styrelsen@asabackvag.se**. För nyckelöverlämning och frågor kring uthyrning ansvarar Ida Storm (85 B), sekreterare@asabackvag.se.
 
 Borttappad nyckel kostar 1 000 kr, då detta kräver att vi måste byta ut lås och samtliga nycklar.
 
