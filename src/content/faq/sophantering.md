@@ -4,6 +4,10 @@ category: Sophantering
 order: 1
 ---
 
+![Miljörummet sett utifrån: rödfärgad träbyggnad med vit dörr](/images/miljorum-utsida.jpg)
+
+![Insidan av miljörummet med gröna kärl för hushållsavfall och bruna kärl för matavfall](/images/miljorum-insida.jpg)
+
 I vårt sophus slänger vi **endast hushållssopor och matavfall** — grön tunna för hushållsavfall, brun tunna för matavfall.
 
 **Tänk på:**
