@@ -117,7 +117,7 @@ const {
   }
 
   .story__title {
-    margin-top: var(--space-3);
+    margin-top: var(--space-2);
     margin-bottom: var(--space-4);
   }
 
@@ -140,23 +140,22 @@ const {
     align-items: center;
     gap: var(--space-2);
     min-height: 44px;
-    font-weight: var(--weight-bold);
-    font-size: var(--text-sm);
-    letter-spacing: 0.03em;
+    font-weight: var(--weight-semibold);
+    font-size: var(--text-base);
     color: var(--color-primary);
-    text-decoration: none;
-    border-bottom: 2px solid var(--color-primary);
+    text-decoration: underline;
+    text-underline-offset: 4px;
     padding: var(--space-2) 0;
   }
 
   .story__link:hover {
     color: var(--color-primary-hover);
-    border-bottom-color: var(--color-primary-hover);
+    text-decoration-thickness: 2px;
   }
 
   @media (min-width: 900px) {
     .story {
-      padding: var(--space-12) 0;
+      padding: var(--space-10) 0;
     }
 
     .story__grid {

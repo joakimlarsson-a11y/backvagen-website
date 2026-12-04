@@ -6,50 +6,52 @@ import Hero from '@/components/sections/Hero.astro';
 import StatsBand from '@/components/sections/StatsBand.astro';
 import ImageStory from '@/components/sections/ImageStory.astro';
 import FeatureTiles from '@/components/sections/FeatureTiles.astro';
+import QuickLinks from '@/components/sections/QuickLinks.astro';
 import QuoteSection from '@/components/sections/QuoteSection.astro';
 import CallToAction from '@/components/sections/CallToAction.astro';
 import { BOOKING_URL } from '@/lib/links';
 
 const stats = [
-  { value: '47', label: 'Hushåll' },
-  { value: '400', unit: 'm', label: 'Till station' },
-  { value: '5', unit: 'min', label: 'Till havet' },
-  { value: '50', unit: 'år', label: 'Av gemenskap' },
+  { value: '47', label: 'hushåll' },
+  { value: '400', unit: 'm', label: 'till Åsa station' },
+  { value: '5', unit: 'min', label: 'till havet' },
+  { value: '1976', label: 'grundades föreningen' },
+];
+
+const quickLinks = [
+  { label: 'Boka kvartersstugan', href: BOOKING_URL, external: true },
+  { label: 'Sopor och återvinning', href: '/fragor-och-svar#grp-sophantering' },
+  { label: 'Avgifter och fakturor', href: '/avgifter' },
+  { label: 'Felanmälan', href: '/kontakt' },
+  { label: 'Karta över området', href: '/omradet#omradeskarta' },
+  { label: 'Styrelsen', href: '/styrelsen' },
 ];
 
 const tiles = [
   {
-    number: '01',
-    kicker: 'Bostad',
-    title: 'Kvartersstuga',
-    text: 'Festlokal med kök, soffgrupp och fyra sovplatser. Boka online för 150 kr/dygn.',
+    title: 'Kvartersstugan',
+    text: 'Festlokal med kök, soffgrupp och fyra sovplatser. Hyr den för 150 kr/dygn.',
     href: '/vad-ingar/kvartersstugan',
     image: '/images/kvartersstugan.jpg',
     imageAlt: '',
   },
   {
-    number: '02',
-    kicker: 'Bostad',
     title: 'Garage & parkering',
-    text: 'Numrerad plats per hushåll, elbilsladdare installerad 2024.',
+    text: 'En numrerad garage- och parkeringsplats per hushåll. Elbilsladdare sedan 2024.',
     href: '/vad-ingar/garage-parkering',
     image: '/images/garage.jpg',
     imageAlt: '',
   },
   {
-    number: '03',
-    kicker: 'Resurser',
     title: 'Verktyg & utrustning',
-    text: 'Gräsklippare, trimmer, snöblad och stegar att låna.',
+    text: 'Gräsklippare, trimmer, snöblad och stegar som alla får låna.',
     href: '/vad-ingar/verktyg',
     image: '/images/tvattgaraget.jpg',
     imageAlt: '',
   },
   {
-    number: '04',
-    kicker: 'Utomhus',
     title: 'Grönytor & lekplats',
-    text: 'Gemensamma ytor vi sköter själva på två årliga arbetsdagar.',
+    text: 'Gemensamma ytor som vi sköter själva på två arbetsdagar per år.',
     href: '/vad-ingar/gronytor-lekplats',
     image: '/images/lekplats.jpg',
     imageAlt: '',
@@ -59,51 +61,49 @@ const tiles = [
 
 <Public
   title="Bäckvägens Samfällighetsförening"
-  description="47 hushåll i Åsa, Kungsbacka — en välskött samfällighet sedan 1976 mellan havet och järnvägsstationen."
+  description="47 hushåll i Åsa, Kungsbacka. Information om området, avgifter, kvartersstugan och styrelsen för Bäckvägens samfällighetsförening."
 >
   <Hero
-    kicker="SAMFÄLLIGHETSFÖRENING · SEDAN 1976"
-    headline="Där havet möter"
-    headlineAccent="vardagen."
-    lede="47 hem i ett välskött kvarter mellan Åsa station och Västkusten. Ett av Kungsbackas lugnare grannskap — och vi sköter det själva."
-    primaryCta={{ label: 'Utforska området', href: '/omradet' }}
-    secondaryCta={{ label: 'Avgifter & fakta', href: '/avgifter' }}
+    kicker="Åsa, Kungsbacka"
+    headline="Bäckvägens samfällighetsförening"
+    lede="47 hushåll i ett lugnt kvarter mellan Åsa station och havet. Vi har skött området tillsammans sedan 1976. Här hittar du det du behöver veta som boende eller blivande granne."
+    primaryCta={{ label: 'Om området', href: '/omradet' }}
+    secondaryCta={{ label: 'Avgifter', href: '/avgifter' }}
     backgroundImage="/images/placeholders/asa-sunset.jpg"
     backgroundImageAlt=""
   />
 
   <StatsBand stats={stats} />
 
+  <QuickLinks title="Vanliga ärenden" links={quickLinks} />
+
+  <FeatureTiles
+    title="Det här delar vi på"
+    lede="Varje hus har en andel i samfälligheten, och därmed i allt det gemensamma."
+    tiles={tiles}
+  />
+
   <ImageStory
-    kicker="KVARTERSSTUGAN"
-    title="Ett hem utöver ditt eget."
-    text="Festlokal med kök, soffgrupp, matbord för åtta och fyra sovplatser. Boka stugan för 150 kr/dygn för barnkalas eller gäster — lediga datum ser du direkt i bokningsportalen."
-    linkLabel="Läs om kvartersstugan"
+    kicker="Kvartersstugan"
+    title="Hyr stugan för kalas eller gäster"
+    text="Stugan har kök, soffgrupp, matbord för åtta och fyra sovplatser. Den kostar 150 kr/dygn att hyra, och lediga datum ser du direkt i bokningsportalen."
+    linkLabel="Om kvartersstugan"
     linkHref="/vad-ingar/kvartersstugan"
     secondaryLinkLabel="Boka stugan"
     secondaryLinkHref={BOOKING_URL}
     image="/images/kvartersstugan.jpg"
     imageAlt="Kvartersstugan, en ljus träbyggnad intill lekplatsen"
-    imageCaption="Kvartersstugan"
-  />
-
-  <FeatureTiles
-    kicker="VAD INGÅR I OMRÅDET"
-    title="Det ni köper med tomten."
-    lede="Mer än bara ett hus — en andel i ett grannskap vi byggt tillsammans sedan 1976."
-    tiles={tiles}
   />
 
   <QuoteSection
-    label="FRÅN STYRELSEN"
-    quote="Tillsammans är vi 47 hushåll som strävar för att bo i ett trivsamt, välskött och tryggt område."
-    attribution="Bäckvägens Samfällighetsförening"
+    label="Från styrelsen"
+    quote="Tillsammans är vi 47 hushåll som strävar efter att bo i ett trivsamt, välskött och tryggt område."
   />
 
   <CallToAction
     title="Bor du redan här?"
-    description="Frågor & svar om sophantering, stugbokning, vatten och arbetsdagar — plus styrelsens kontaktuppgifter."
-    buttonLabel="Frågor & svar"
+    description="Läs om sophantering, vatten, snöröjning och arbetsdagar under Frågor & svar."
+    buttonLabel="Till Frågor & svar"
     buttonHref="/fragor-och-svar"
   />
 </Public>

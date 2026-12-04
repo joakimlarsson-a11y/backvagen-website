@@ -8,12 +8,12 @@ const board = (await getCollection('styrelsen')).sort((a, b) => a.data.order - b
 
 const boardDuties = [
   'Förvalta föreningens tillgångar',
-  'Föra redovisning över föreningens räkenskaper',
-  'Sammankalla till ordinarie föreningsstämma',
-  'Sammankalla till extra föreningsstämma (vid behov)',
+  'Redovisa föreningens räkenskaper',
+  'Kalla till ordinarie föreningsstämma',
+  'Kalla till extra föreningsstämma vid behov',
   'Avge förvaltningsberättelse över föreningens verksamhet och ekonomi till ordinarie föreningsstämma',
-  'Hålla förvaltningsberättelse, revisionsberättelse och förslag till inkomst- och utgiftsstat tillgängliga, inför ordinarie föreningsstämma',
-  'Hålla underhålls- och förnyelseplan tillgänglig, inför ordinarie föreningsstämma',
+  'Hålla förvaltningsberättelse, revisionsberättelse och förslag till inkomst- och utgiftsstat tillgängliga inför ordinarie föreningsstämma',
+  'Hålla underhålls- och förnyelseplanen tillgänglig inför ordinarie föreningsstämma',
 ];
 ---
 
@@ -24,12 +24,11 @@ const boardDuties = [
   <section class="board">
     <Container>
       <header class="board__header">
-        <p class="kicker">FÖRENINGEN</p>
         <h1>Styrelsen</h1>
         <p class="lede">
-          Vid frågor eller felanmälan, använd i första hand gemensamma e-postadressen
-          <a href="mailto:styrelsen@asabackvag.se">styrelsen@asabackvag.se</a>.
-          Styrelsens ledamöter utses genom rullande schema vid ordinarie föreningsstämma.
+          Har du en fråga eller vill felanmäla något? Mejla i första hand
+          <a href="mailto:styrelsen@asabackvag.se">styrelsen@asabackvag.se</a>,
+          så når du hela styrelsen.
         </p>
       </header>
 
@@ -39,7 +38,7 @@ const boardDuties = [
             <li>
               <Card surface="surface" bordered padding="5">
                 <article class="board-card">
-                  <div class="board-card__role">{m.role}</div>
+                  <p class="board-card__role">{m.role}</p>
                   <h2 class="board-card__name">{m.name}</h2>
                   {m.house && <p class="board-card__house">Hus {m.house}</p>}
                   {m.email && (
@@ -61,9 +60,9 @@ const boardDuties = [
         <Card surface="alt" bordered padding="6">
           <h2>Styrelsens uppdrag</h2>
           <p>
-            Styrelsens ledamöter utses genom rullande schema (ordförande,
-            sekreterare och kassör kan väljas utanför schemat) vid ordinarie
-            föreningsstämma och har i uppdrag att bland annat:
+            Ledamöterna väljs på den ordinarie föreningsstämman enligt ett
+            rullande schema. Ordförande, sekreterare och kassör kan väljas utanför
+            schemat. Styrelsen ska bland annat:
           </p>
           <ul>
             {boardDuties.map((duty) => <li>{duty}</li>)}
@@ -73,29 +72,25 @@ const boardDuties = [
         <Card surface="alt" bordered padding="6">
           <h2>Föreningsstämma (årsstämma)</h2>
           <p>
-            Den ordinarie föreningsstämman utgör en viktig möjlighet att ta del av
-            och påverka vad som sker inom samfällighetsföreningen. Motioner ska
-            vara styrelsen tillhanda senast i januari månad. Praxis inom föreningen
-            har blivit att samtliga av de begärda handlingarna, som skall hållas
-            tillgängliga för medlemmarna, delas ut tillsammans med kallelsen till
-            stämman.
+            På den ordinarie föreningsstämman kan du ta del av och påverka det som
+            händer i föreningen. Motioner ska ha kommit in till styrelsen senast i
+            januari. Alla handlingar som ska finnas tillgängliga för medlemmarna
+            delas i regel ut tillsammans med kallelsen.
           </p>
           <p>
-            Om man inte kan delta på årsstämman kan man utse ombud att delta genom
-            fullmakt. Ombud får bara företräda maximalt en medlem. Endast en person
-            per hushåll har rösträtt på föreningsstämman.
+            Kan du inte komma kan du ge ett ombud fullmakt att delta i ditt
+            ställe. Ett ombud får bara företräda en medlem. Varje hushåll har en
+            röst.
           </p>
         </Card>
 
         <Card surface="alt" bordered padding="6">
           <h2>Styrelsemöte</h2>
           <p>
-            Styrelsen sammanträder normalt en gång i månaden, där det blivit
-            praxis att mötas första söndagen i månaden kl. 18:00 och att mötet
-            äger rum i Kvartersstugan. På mötet avhandlas frågor rörande
-            samfällighetens ekonomi, löpande förvaltning och eventuella frågor
-            från medlemmarna. Mötesprotokollet anslås på anslagstavla utanför
-            Kvartersstugan.
+            Styrelsen träffas normalt en gång i månaden, oftast första söndagen
+            kl. 18.00 i kvartersstugan. Där tar vi upp föreningens ekonomi, den
+            löpande förvaltningen och frågor från medlemmarna. Protokollet sätts
+            upp på anslagstavlan utanför kvartersstugan.
           </p>
         </Card>
       </section>
@@ -159,15 +154,13 @@ const boardDuties = [
 
   .board-card {
     display: grid;
-    gap: var(--space-2);
+    gap: var(--space-1);
   }
 
   .board-card__role {
-    font-size: var(--text-xs);
-    letter-spacing: 0.15em;
-    text-transform: uppercase;
-    color: var(--color-primary-soft);
-    font-weight: 700;
+    margin: 0;
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
   }
 
   .board-card__name {
@@ -191,22 +184,19 @@ const boardDuties = [
 
   .board-card__contact div {
     display: grid;
-    grid-template-columns: 80px 1fr;
+    grid-template-columns: 4rem 1fr;
     gap: var(--space-3);
     align-items: baseline;
   }
 
   .board-card__contact dt {
     color: var(--color-text-muted);
-    font-size: var(--text-xs);
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
   }
 
   .board-card__contact dd {
     margin: 0;
     font-weight: var(--weight-medium);
-    word-break: break-all;
+    overflow-wrap: anywhere;
   }
 
   .board-card__contact a {

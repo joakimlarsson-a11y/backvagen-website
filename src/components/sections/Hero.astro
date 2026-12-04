@@ -30,51 +30,50 @@ const {
 ---
 
 <section class="hero" aria-labelledby="hero-title">
-  <div class="hero__bg" aria-hidden={!backgroundImage || !backgroundImageAlt}>
-    {
-      backgroundImage ? (
-        <img
-          src={backgroundImage}
-          alt={backgroundImageAlt ?? ''}
-          class="hero__bg-image"
-          loading="eager"
-          decoding="async"
-        />
-      ) : (
-        <div class="hero__bg-fallback" />
-      )
-    }
-    <div class="hero__bg-overlay"></div>
-  </div>
-
   <Container>
-    <div class="hero__inner">
-      {kicker && <p class="kicker hero__kicker">{kicker}</p>}
-      <h1 id="hero-title" class="hero__headline">
-        {headline}
+    <div class:list={['hero__grid', backgroundImage && 'hero__grid--media']}>
+      <div class="hero__inner">
+        {kicker && <p class="kicker hero__kicker">{kicker}</p>}
+        <h1 id="hero-title" class="hero__headline">
+          {headline}
+          {
+            headlineAccent && (
+              <>
+                <br />
+                {headlineAccent}
+              </>
+            )
+          }
+        </h1>
+        {lede && <p class="hero__lede">{lede}</p>}
         {
-          headlineAccent && (
-            <>
-              <br />
-              <em>{headlineAccent}</em>
-            </>
+          (primaryCta || secondaryCta) && (
+            <div class="hero__cta-row">
+              {primaryCta && (
+                <a href={primaryCta.href} class="hero__cta hero__cta--primary">
+                  {primaryCta.label}
+                </a>
+              )}
+              {secondaryCta && (
+                <a href={secondaryCta.href} class="hero__cta hero__cta--secondary">
+                  {secondaryCta.label}
+                </a>
+              )}
+            </div>
           )
         }
-      </h1>
-      {lede && <p class="hero__lede">{lede}</p>}
+      </div>
       {
-        (primaryCta || secondaryCta) && (
-          <div class="hero__cta-row">
-            {primaryCta && (
-              <a href={primaryCta.href} class="hero__cta hero__cta--primary">
-                {primaryCta.label}
-              </a>
-            )}
-            {secondaryCta && (
-              <a href={secondaryCta.href} class="hero__cta hero__cta--ghost">
-                {secondaryCta.label}
-              </a>
-            )}
+        backgroundImage && (
+          <div class="hero__media">
+            <img
+              src={backgroundImage}
+              alt={backgroundImageAlt ?? ''}
+              class="hero__image"
+              loading="eager"
+              decoding="async"
+              fetchpriority="high"
+            />
           </div>
         )
       }
@@ -84,73 +83,31 @@ const {
 
 <style>
   .hero {
-    position: relative;
-    overflow: hidden;
-    background: var(--color-primary);
-    isolation: isolate;
+    background: var(--color-surface);
+    padding: var(--space-8) 0;
   }
 
-  .hero__bg {
-    position: absolute;
-    inset: 0;
-    z-index: 0;
-  }
-
-  .hero__bg-image,
-  .hero__bg-fallback {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-  }
-
-  .hero__bg-fallback {
-    background: linear-gradient(135deg, #3a6b8f 0%, #1a3a5c 50%, #0f2a47 100%);
-  }
-
-  .hero__bg-overlay {
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(
-      180deg,
-      rgba(15, 42, 71, 0.35) 0%,
-      rgba(15, 42, 71, 0.78) 100%
-    );
-  }
-
-  .hero__inner {
-    position: relative;
-    z-index: 2;
-    padding: var(--space-10) 0 var(--space-12);
-    color: var(--color-text-invert);
+  .hero__grid {
+    display: grid;
+    gap: var(--space-6);
+    align-items: center;
   }
 
   .hero__kicker {
-    color: var(--color-text-invert);
-    opacity: 0.9;
-    margin-bottom: var(--space-5);
+    margin-bottom: var(--space-2);
   }
 
   .hero__headline {
-    color: var(--color-text-invert);
-    font-size: clamp(2.5rem, 6vw + 1rem, var(--text-5xl));
-    font-weight: var(--weight-black);
-    line-height: var(--leading-tight);
-    letter-spacing: var(--tracking-tighter);
+    font-size: clamp(2rem, 3vw + 1rem, var(--text-5xl));
     max-width: 18ch;
-    margin-bottom: var(--space-5);
-  }
-
-  .hero__headline em {
-    font-style: normal;
-    border-bottom: 4px solid var(--color-text-invert);
-    padding-bottom: 2px;
+    margin-bottom: var(--space-4);
   }
 
   .hero__lede {
-    color: rgba(247, 244, 238, 0.92);
     font-size: var(--text-lg);
     line-height: var(--leading-normal);
-    max-width: 55ch;
+    color: var(--color-text);
+    max-width: 52ch;
     margin-bottom: var(--space-6);
   }
 
@@ -158,58 +115,60 @@ const {
     display: flex;
     flex-wrap: wrap;
     gap: var(--space-3);
-    align-items: center;
   }
 
   .hero__cta {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    min-height: 52px;
-    padding: var(--space-3) var(--space-6);
-    font-weight: var(--weight-bold);
-    font-size: var(--text-sm);
-    letter-spacing: 0.05em;
-    text-transform: uppercase;
+    min-height: 48px;
+    padding: var(--space-2) var(--space-5);
+    font-weight: var(--weight-semibold);
+    font-size: var(--text-base);
     text-decoration: none;
-    border-radius: var(--radius-md);
-    border: 2px solid transparent;
+    border-radius: var(--radius-lg);
+    border: 2px solid var(--color-primary);
     transition: background var(--transition-fast), color var(--transition-fast);
   }
 
   .hero__cta--primary {
-    background: var(--color-bg);
+    background: var(--color-primary);
+    color: var(--color-text-invert);
+  }
+
+  .hero__cta--primary:hover {
+    background: var(--color-primary-hover);
+    border-color: var(--color-primary-hover);
+  }
+
+  .hero__cta--secondary {
+    background: var(--color-surface);
     color: var(--color-primary);
   }
 
-  .hero__cta--primary:hover,
-  .hero__cta--primary:focus-visible {
-    background: var(--color-surface);
+  .hero__cta--secondary:hover {
+    background: var(--color-surface-alt);
   }
 
-  .hero__cta--ghost {
-    background: transparent;
-    color: var(--color-text-invert);
-    border-color: rgba(247, 244, 238, 0.5);
+  .hero__media {
+    margin: 0;
   }
 
-  .hero__cta--ghost:hover,
-  .hero__cta--ghost:focus-visible {
-    background: rgba(247, 244, 238, 0.12);
-    border-color: var(--color-text-invert);
+  .hero__image {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: var(--radius-xl);
   }
 
-  /* Reverse focus ring on the dark hero */
-  .hero__cta:focus-visible {
-    outline: var(--focus-ring-width) solid var(--color-focus-invert);
-    outline-offset: var(--focus-ring-offset);
-    box-shadow: 0 0 0 calc(var(--focus-ring-width) + var(--focus-ring-offset) + 2px)
-      var(--color-primary);
-  }
+  @media (min-width: 900px) {
+    .hero {
+      padding: var(--space-10) 0;
+    }
 
-  @media (min-width: 700px) {
-    .hero__inner {
-      padding: var(--space-12) 0 var(--space-16);
+    .hero__grid--media {
+      grid-template-columns: 1.1fr 1fr;
+      gap: var(--space-10);
     }
   }
 </style>

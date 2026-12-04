@@ -29,8 +29,7 @@ const { title, description, buttonLabel, buttonHref } = Astro.props;
 <style>
   .cta {
     background: var(--color-bg);
-    border-top: 3px solid var(--color-primary);
-    padding: var(--space-8) 0;
+    padding: var(--space-8) 0 var(--space-12);
   }
 
   .cta__grid {
@@ -38,6 +37,9 @@ const { title, description, buttonLabel, buttonHref } = Astro.props;
     grid-template-columns: 1fr;
     gap: var(--space-5);
     align-items: center;
+    padding: var(--space-6);
+    background: var(--color-surface-alt);
+    border-radius: var(--radius-xl);
   }
 
   .cta__title {
@@ -58,16 +60,14 @@ const { title, description, buttonLabel, buttonHref } = Astro.props;
     align-items: center;
     justify-content: center;
     gap: var(--space-3);
-    min-height: 52px;
-    padding: 0 var(--space-6);
+    min-height: 48px;
+    padding: 0 var(--space-5);
     background: var(--color-primary);
     color: var(--color-text-invert);
-    font-weight: var(--weight-bold);
-    font-size: var(--text-sm);
-    letter-spacing: 0.05em;
-    text-transform: uppercase;
+    font-weight: var(--weight-semibold);
+    font-size: var(--text-base);
     text-decoration: none;
-    border-radius: var(--radius-md);
+    border-radius: var(--radius-lg);
     justify-self: start;
     transition: background var(--transition-fast);
   }
@@ -78,13 +78,10 @@ const { title, description, buttonLabel, buttonHref } = Astro.props;
   }
 
   @media (min-width: 700px) {
-    .cta {
-      padding: var(--space-10) 0;
-    }
-
     .cta__grid {
       grid-template-columns: 1fr auto;
       gap: var(--space-8);
+      padding: var(--space-8);
     }
 
     .cta__btn {

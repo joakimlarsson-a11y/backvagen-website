@@ -14,7 +14,7 @@ interface Props {
 }
 
 const {
-  brand = 'BÄCKVÄGEN · ÅSA',
+  brand = 'Bäckvägens samfällighet',
   brandHref = '/',
   links = [],
   currentPath,
@@ -90,10 +90,8 @@ function isActive(href: string, current: string) {
     position: sticky;
     top: 0;
     z-index: 40;
-    background: rgba(247, 244, 238, 0.92);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    border-bottom: 1px solid rgba(15, 42, 71, 0.08);
+    background: var(--color-surface);
+    border-bottom: 1px solid var(--color-border-soft);
   }
 
   .nav {
@@ -108,9 +106,9 @@ function isActive(href: string, current: string) {
     display: inline-flex;
     align-items: center;
     min-height: 44px;
-    font-weight: var(--weight-black);
-    font-size: var(--text-xs);
-    letter-spacing: var(--tracking-widest);
+    font-weight: var(--weight-bold);
+    font-size: var(--text-base);
+    letter-spacing: var(--tracking-tight);
     color: var(--color-primary);
     text-decoration: none;
     padding-block: var(--space-3);
@@ -126,7 +124,7 @@ function isActive(href: string, current: string) {
     margin: 0;
     display: flex;
     align-items: center;
-    gap: var(--space-5);
+    gap: var(--space-3);
   }
 
   .nav__link {
@@ -147,7 +145,7 @@ function isActive(href: string, current: string) {
 
   .nav__link--active {
     color: var(--color-primary);
-    font-weight: var(--weight-bold);
+    font-weight: var(--weight-semibold);
     border-bottom-color: var(--color-primary);
   }
 

@@ -1,22 +1,23 @@
 :root {
   /* ==========  COLORS  ========== */
-  --color-bg:           #F7F4EE;
+  --color-bg:           #FFFFFF;
   --color-surface:      #FFFFFF;
-  --color-surface-alt:  #EFE9DE;
+  --color-surface-alt:  #F4F2EC;
+  --color-tint:         #F9F8F5;
 
   --color-text:         #1A1A1A;
   --color-text-muted:   #4A4A4A;
-  --color-text-invert:  #F7F4EE;
+  --color-text-invert:  #FFFFFF;
 
   --color-primary:      #0F2A47;
-  --color-primary-hover:#1A3A5C;
-  --color-primary-soft: #1A3A5C;
+  --color-primary-hover:#1E4470;
+  --color-primary-soft: #1E4470;
 
-  --color-border:       #7A7363;
-  --color-border-soft:  #D8D1C2;
+  --color-border:       #767066;
+  --color-border-soft:  #E3DFD6;
 
   --color-focus:        #0F2A47;
-  --color-focus-invert: #F7F4EE;
+  --color-focus-invert: #FFFFFF;
 
   --color-danger:       #991B1B;
   --color-danger-bg:    #FEE2E2;
@@ -33,9 +34,9 @@
   --text-lg:            1.125rem;
   --text-xl:            1.5rem;
   --text-2xl:           2rem;
-  --text-3xl:           2.75rem;
-  --text-4xl:           3.5rem;
-  --text-5xl:           4.5rem;
+  --text-3xl:           2.25rem;
+  --text-4xl:           2.75rem;
+  --text-5xl:           3.25rem;
 
   --weight-regular:     400;
   --weight-medium:      500;
@@ -43,13 +44,13 @@
   --weight-bold:        700;
   --weight-black:       900;
 
-  --leading-tight:      1.05;
+  --leading-tight:      1.15;
   --leading-snug:       1.25;
   --leading-normal:     1.55;
   --leading-relaxed:    1.65;
 
-  --tracking-tighter:   -0.035em;
-  --tracking-tight:     -0.025em;
+  --tracking-tighter:   -0.02em;
+  --tracking-tight:     -0.01em;
   --tracking-normal:    0;
   --tracking-wide:      0.05em;
   --tracking-widest:    0.15em;
@@ -81,7 +82,7 @@
   --container-max:      1200px;
   --container-narrow:   820px;
   --container-padding:  clamp(1rem, 5vw, 3rem);
-  --nav-height:         72px;
+  --nav-height:         64px;
 
   /* ==========  FOCUS  ========== */
   --focus-ring-width:   3px;

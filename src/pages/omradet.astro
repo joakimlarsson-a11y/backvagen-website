@@ -12,15 +12,14 @@ const breadcrumbs = [
 
 <ContentPage
   title="Om området"
-  lede="Bäckvägens samfällighet består av 47 hushåll i Åsa, Kungsbacka. Här är vad som ingår och hur området är organiserat."
-  kicker="OM SAMFÄLLIGHETEN"
+  lede="Bäckvägens samfällighet består av 47 hushåll i Åsa, Kungsbacka. Här ser du vad samfälligheten förvaltar, hur området ser ut och vad som gäller för dig som äger ett hus här."
   breadcrumbs={breadcrumbs}
   sidebar={true}
 >
-  <h2>Samfällighetens omfattning</h2>
+  <h2>Det här förvaltar samfälligheten</h2>
   <p>
-    Samfälligheten förvaltar fastigheten Åsa 1:218 och gemensamhetsanläggning
-    enligt anläggningsbeslut. Följande ingår:
+    Samfälligheten förvaltar fastigheten Åsa 1:218 och den
+    gemensamhetsanläggning som anges i anläggningsbeslutet. Det omfattar:
   </p>
   <ul>
     <li>Kvartersmark (lekplats, grönområden och gatumark)</li>
@@ -32,7 +31,7 @@ const breadcrumbs = [
 
   <h2>Karta över fastigheten</h2>
   <p>
-    Fastigheten Åsa 1:218 är markerad med blå linje på kartan nedan.
+    Fastigheten Åsa 1:218 är markerad med en blå linje.
   </p>
   <figure>
     <img
@@ -40,11 +39,10 @@ const breadcrumbs = [
       alt="Flygfoto över Åsa 1:218 med fastighetsgränsen markerad i blått. Bostadshusen ligger i kvarter väster om gemensamma garagelängor och parkeringar längs vägen i öster."
       loading="lazy"
       decoding="async"
-      style="max-width: 100%; height: auto;"
     />
   </figure>
 
-  <h2>Områdeskarta</h2>
+  <h2 id="omradeskarta">Områdeskarta</h2>
   <p>
     Kartan visar husnummer, garagelängor med platsnummer, kvartersstugan,
     lekplatsen, miljörummet och tvättgaraget. Norr är uppåt.
@@ -55,66 +53,66 @@ const breadcrumbs = [
       alt="Områdeskarta över Åsa bäckväg med bostadshus märkta med husnummer, garagelängor 1–5, kvartersstuga och lekplats i mitten, miljörum och tvättgarage vid parkeringen i nordost."
       loading="lazy"
       decoding="async"
-      style="max-width: 100%; height: auto;"
     />
   </figure>
 
   <h2>Vad gäller vid ägarbyte?</h2>
   <p>
-    Vid försäljning är det den tidigare ägarens skyldighet att lämna uppgifter
-    till styrelsen om vem som köpt fastigheten, samt från vilket datum den nye
-    ägaren tillträder. Samfällighetsavgiften betalas enligt debiteringslängd.
-    Köpare och säljare har skyldighet att sinsemellan fördela kostnaderna i
-    samband med försäljning. Samfälligheten gör ingen delning av
-    samfällighetsavgiften.
+    Säljer du ditt hus är det du som säljare som ska meddela styrelsen vem som
+    har köpt fastigheten och från vilket datum den nya ägaren tillträder.
+  </p>
+  <p>
+    Samfällighetsavgiften betalas enligt debiteringslängden. Köpare och säljare
+    fördelar själva kostnaderna mellan sig i samband med försäljningen.
+    Samfälligheten delar inte upp avgiften.
   </p>
 
   <h2>Medlemskap</h2>
   <p>
-    Alla som är fastighetsägare i området blir automatiskt medlemmar i
-    samfälligheten, med ett medlemskap per fastighet. Samfälligheten är en
-    juridisk person med ansvar mot myndigheter. Medlemskapet är bundet av
-    servitut till varje enskild fastighet och därmed tvingande.
+    Alla fastighetsägare i området är automatiskt medlemmar i samfälligheten,
+    med ett medlemskap per fastighet. Medlemskapet är knutet till fastigheten
+    genom servitut och är därför obligatoriskt. Samfälligheten är en juridisk
+    person med ansvar gentemot myndigheter.
   </p>
 
   <h2>Byggnation inom Åsa 1:218</h2>
   <p>
-    Det är inte tillåtet att ta uppföra byggnadsverk, anläggning eller ta
-    samfällighetsföreningens mark i anspråk. För frågor som rör
-    bygglovspliktiga åtgärder inom medlems egen fastighet hänvisar vi till att
-    kontakta Bygg- och miljöförvaltningen, Kungsbacka kommun, Kontaktcenter
-    0300-83 40 00.
+    Det är inte tillåtet att uppföra byggnader eller anläggningar på
+    samfällighetens mark, eller att ta marken i anspråk på annat sätt.
+  </p>
+  <p>
+    Har du frågor om bygglov på din egen fastighet? Kontakta Bygg- och
+    miljöförvaltningen på Kungsbacka kommun via Kontaktcenter,
+    <a href="tel:+46300834000">0300-83 40 00</a>.
   </p>
 
   <Card slot="sidebar" surface="alt" bordered padding="5">
-    <p style="margin-bottom: var(--space-3); font-size: var(--text-xs); letter-spacing: 0.15em; color: var(--color-primary); font-weight: 700; text-transform: uppercase;">Snabbfakta</p>
-    <dl style="margin: 0; font-size: var(--text-sm); display: grid; gap: var(--space-3);">
-      <div style="display: flex; justify-content: space-between; gap: var(--space-3);">
-        <dt style="color: var(--color-text-muted);">Hushåll</dt>
-        <dd style="margin: 0; font-weight: 700; color: var(--color-primary);">47</dd>
+    <h2 class="box-title">Snabbfakta</h2>
+    <dl class="facts">
+      <div>
+        <dt>Hushåll</dt>
+        <dd>47</dd>
       </div>
-      <div style="display: flex; justify-content: space-between; gap: var(--space-3);">
-        <dt style="color: var(--color-text-muted);">Fastighet</dt>
-        <dd style="margin: 0; font-weight: 700; color: var(--color-primary);">Åsa 1:218</dd>
+      <div>
+        <dt>Fastighet</dt>
+        <dd>Åsa 1:218</dd>
       </div>
-      <div style="display: flex; justify-content: space-between; gap: var(--space-3);">
-        <dt style="color: var(--color-text-muted);">Grundat</dt>
-        <dd style="margin: 0; font-weight: 700; color: var(--color-primary);">1976</dd>
+      <div>
+        <dt>Grundad</dt>
+        <dd>1976</dd>
       </div>
-      <div style="display: flex; justify-content: space-between; gap: var(--space-3);">
-        <dt style="color: var(--color-text-muted);">Org.nr</dt>
-        <dd style="margin: 0; font-weight: 700; color: var(--color-primary);">716407-8201</dd>
+      <div>
+        <dt>Org.nr</dt>
+        <dd>716407-8201</dd>
       </div>
     </dl>
   </Card>
 
   <Card slot="sidebar" surface="alt" bordered padding="5">
-    <p style="margin-bottom: var(--space-3); font-size: var(--text-xs); letter-spacing: 0.15em; color: var(--color-primary); font-weight: 700; text-transform: uppercase;">Kontakt</p>
-    <p style="font-size: var(--text-sm); color: var(--color-text-muted); margin-bottom: var(--space-2);">
-      Frågor om området eller föreningen:
-    </p>
-    <p style="margin: 0;">
-      <a href="mailto:styrelsen@asabackvag.se" style="font-weight: 700;">styrelsen@<wbr />asabackvag.se</a>
+    <h2 class="box-title">Frågor om området?</h2>
+    <p class="box-text">Mejla styrelsen, så hjälper vi dig.</p>
+    <p class="box-link">
+      <a href="mailto:styrelsen@asabackvag.se">styrelsen@<wbr />asabackvag.se</a>
     </p>
   </Card>
 </ContentPage>

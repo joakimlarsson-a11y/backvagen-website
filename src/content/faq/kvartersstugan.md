@@ -4,6 +4,6 @@ category: Övrigt
 order: 10
 ---
 
-Kvartersstugan bokas i vår [bokningsportal](https://kvarterstugan.asabackvag.se/), där du ser vilka datum som är lediga. Stugan hyrs dygnsvis (12:00–12:00) för 150 kr/dygn.
+Du bokar kvartersstugan i [bokningsportalen](https://kvarterstugan.asabackvag.se/), där du också ser vilka datum som är lediga. Stugan hyrs per dygn (kl. 12–12) och kostar 150 kr/dygn.
 
-Läs om nyckelöverlämning, betalning och städning på sidan [Kvartersstugan](/vad-ingar/kvartersstugan).
+Om nyckel, betalning och städning kan du läsa på sidan [Kvartersstugan](/vad-ingar/kvartersstugan).

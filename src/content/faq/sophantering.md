@@ -8,14 +8,14 @@ order: 1
 
 ![Insidan av miljörummet med gröna kärl för hushållsavfall och bruna kärl för matavfall](/images/miljorum-insida.jpg)
 
-I vårt sophus slänger vi **endast hushållssopor och matavfall** — grön tunna för hushållsavfall, brun tunna för matavfall.
+I sophuset slänger vi **bara hushållssopor och matavfall**: hushållsavfall i den gröna tunnan och matavfall i den bruna.
 
 **Tänk på:**
 
-- Släng **endast** hushållsavfall och matavfall
-- Tillse att locket på kärlet **alltid** är stängt (öppet lock = skadedjur)
-- Fyll inte ett redan fullt kärl (överfyllt kärl = straffavgift)
-- Släng inte återvinning, byggavfall eller andra grovsopor
+- Släng **bara** hushållsavfall och matavfall.
+- Stäng **alltid** locket. Öppet lock lockar skadedjur.
+- Fyll inte på ett kärl som redan är fullt. Överfyllda kärl ger straffavgift.
+- Släng inte återvinning, byggavfall eller andra grovsopor här.
 
 ### Grön tunna (hushållsavfall)
 
@@ -23,6 +23,8 @@ Blöja, binda, tops · Tampong, kondom · Kuvert, post-it-lapp · Papper med kli
 
 ### Brun tunna (matavfall)
 
-Matrester · Kött- och fiskben · Skal från ägg, apelsin och liknande · Te, tepåse (utan etikett och häftklammer) · Kaffesump och filter · Rester från snittblommor (inte jord och krukväxter) · Popcorn, godis, choklad (inte tuggummi) · Fallfrukt — **OBS: endast små mängder i bruna påsar!** Du får inte fylla kärlet med fallfrukt, då blir det för tungt och vi kan inte tömma det. Fallfrukt kan du varje höst lämna på återvinningscentralerna.
+Matrester · Kött- och fiskben · Skal från ägg, apelsin och liknande · Te, tepåse (utan etikett och häftklammer) · Kaffesump och filter · Rester från snittblommor (inte jord och krukväxter) · Popcorn, godis, choklad (inte tuggummi) · Fallfrukt, **men bara små mängder i bruna påsar**
 
-*Källa: Kungsbacka Kommuns informationsbroschyr Avfall och återvinning i Kungsbacka.*
+Fyll inte kärlet med fallfrukt. Då blir det för tungt för att tömmas. Större mängder fallfrukt kan du lämna på återvinningscentralerna varje höst.
+
+*Källa: Kungsbacka kommuns broschyr Avfall och återvinning i Kungsbacka.*

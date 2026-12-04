@@ -16,37 +16,35 @@ const {
 <footer class="footer">
   <Container>
     <div class="footer__inner">
-      <p class="footer__org">
-        BÄCKVÄGENS SAMFÄLLIGHETSFÖRENING · ORG.NR {orgNumber}
-      </p>
-      <p class="footer__email">
-        <a href={`mailto:${email}`}>{email}</a>
-      </p>
-      <p class="footer__credits">
-        <a href={BOOKING_URL}>Boka kvartersstugan</a>
-        <span aria-hidden="true"> · </span>
-        <a href="/bildkallor">Bildkällor</a>
-      </p>
+      <div>
+        <p class="footer__name">Bäckvägens samfällighetsförening</p>
+        <p>Åsa, Kungsbacka · Org.nr {orgNumber}</p>
+      </div>
+      <div>
+        <p class="footer__heading">Kontakt</p>
+        <p><a href={`mailto:${email}`}>{email}</a></p>
+      </div>
+      <ul class="footer__links" role="list">
+        <li><a href={BOOKING_URL}>Boka kvartersstugan</a></li>
+        <li><a href="/fragor-och-svar">Frågor &amp; svar</a></li>
+        <li><a href="/bildkallor">Bildkällor</a></li>
+      </ul>
     </div>
   </Container>
 </footer>
 
 <style>
   .footer {
-    background: var(--color-primary);
-    color: rgba(247, 244, 238, 0.75);
-    padding: var(--space-6) 0;
-    margin-top: var(--space-12);
+    background: var(--color-tint);
+    border-top: 1px solid var(--color-border-soft);
+    color: var(--color-text-muted);
+    padding: var(--space-8) 0;
+    font-size: var(--text-sm);
   }
 
   .footer__inner {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    align-items: center;
-    gap: var(--space-3);
-    font-size: var(--text-xs);
-    letter-spacing: 0.03em;
+    display: grid;
+    gap: var(--space-6);
   }
 
   .footer p {
@@ -54,14 +52,35 @@ const {
     max-width: none;
   }
 
+  .footer__name,
+  .footer__heading {
+    color: var(--color-text);
+    font-weight: var(--weight-semibold);
+    margin-bottom: var(--space-1) !important;
+  }
+
+  .footer__links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: var(--space-1);
+  }
+
   .footer a {
-    color: var(--color-text-invert);
+    color: var(--color-primary);
     text-decoration: underline;
     text-underline-offset: 3px;
   }
 
   .footer a:hover {
-    color: var(--color-text-invert);
+    color: var(--color-primary-hover);
     text-decoration-thickness: 2px;
+  }
+
+  @media (min-width: 700px) {
+    .footer__inner {
+      grid-template-columns: 2fr 1.5fr 1fr;
+    }
   }
 </style>
