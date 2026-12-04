@@ -1,7 +1,6 @@
 ---
 title: Kvartersstugan
-kicker: 'VAD INGÅR I OMRÅDET · 01'
-lede: 'Vår kvartersstuga går att hyra som festlokal eller vid övernattning för gäster. Utrustad med kök, soffgrupp, matbord för åtta och fyra sovplatser.'
+lede: 'Kvartersstugan kan du hyra som festlokal eller när du har övernattande gäster. Den har kök, soffgrupp, matbord för åtta och fyra sovplatser.'
 order: 1
 heroImage: '/images/kvartersstugan.jpg'
 heroImageAlt: 'Kvartersstugan, en ljus träbyggnad intill lekplatsen'
@@ -9,7 +8,7 @@ heroImageCaption: 'Kvartersstugan'
 booking:
   href: 'https://kvarterstugan.asabackvag.se/'
   label: 'Boka kvartersstugan'
-  text: 'Se lediga datum och boka direkt i vår bokningsportal.'
+  text: 'Se lediga datum och boka direkt i bokningsportalen.'
 sidebar:
   - label: 'Hyra'
     value: '150 kr/dygn'
@@ -23,7 +22,7 @@ sidebar:
 
 ## Utrustning
 
-Stugan är utrustad med:
+I stugan finns:
 
 - WC med handfat och städskåp
 - Kök med spis, ugn, kyl/frys, porslin, grytor och övriga köksredskap
@@ -34,33 +33,33 @@ Stugan är utrustad med:
 
 ## Bokning och nyckel
 
-Bokning görs i vår [bokningsportal](https://kvarterstugan.asabackvag.se/), där du ser vilka datum som är lediga. För nyckelöverlämning och frågor kring uthyrning ansvarar Ida Storm (85 B), sekreterare@asabackvag.se.
+Du bokar stugan i [bokningsportalen](https://kvarterstugan.asabackvag.se/), där du också ser vilka datum som är lediga. Ida Storm (85B) ansvarar för nyckelöverlämning och svarar på frågor om uthyrningen: [sekreterare@asabackvag.se](mailto:sekreterare@asabackvag.se).
 
-Borttappad nyckel kostar 1 000 kr, då detta kräver att vi måste byta ut lås och samtliga nycklar.
+Tappar du bort nyckeln kostar det 1 000 kr, eftersom vi då måste byta lås och alla nycklar.
 
 ## Hyra och betalning
 
-Stugan hyrs dygnsvis (12:00–12:00) till en kostnad av 150 kr/dygn. Bord och stolar kostar 50 kr/dygn. Hyra betalas till bankgiro 229-2787. Ange husnummer på inbetalning.
+Stugan hyrs per dygn (kl. 12–12) och kostar 150 kr/dygn. Bord och stolar kostar 50 kr/dygn. Betala till bankgiro **229-2787** och skriv ditt husnummer på betalningen.
 
 ## Städning
 
-Oavsett vad stugan används till ska städning utföras enligt följande checklista:
+Oavsett vad du har använt stugan till ska du städa enligt checklistan:
 
-- Sopa golv och våttorka med lätt fuktad trasa (inkl. WC)
-- Tillse att sopor slängs
+- Sopa golvet och våttorka med lätt fuktad trasa (även WC)
+- Släng soporna
 - Dammtorka
-- Bord torkas av
-- Diska och torka bestick samt köksporslin, ställ tillbaka i skåp
+- Torka av borden
+- Diska och torka bestick och porslin, och ställ tillbaka i skåpen
 - Rengör spis och ugn
-- Torka ur och stäng av kyl/frys (dörrar lämnas på glänt)
-- Toalett och handfat rengörs och torkas av
-- Tillse att samtliga fönster är stängda
-- Tillse att det lämnas minst 10 cm mellan soffa och element vid fönstret
-- Tillse att termostaterna på respektive element lämnas på max
-- Tillse att central termostat (på väggen till WC) lämnas på 15 grader
+- Torka ur och stäng av kyl och frys, och lämna dörrarna på glänt
+- Rengör och torka av toalett och handfat
+- Stäng alla fönster
+- Lämna minst 10 cm mellan soffan och elementet vid fönstret
+- Vrid termostaterna på elementen till max
+- Ställ den centrala termostaten (på väggen vid WC) på 15 grader
 
-Vid hyra av bord och stolar, tillse att dessa är avtorkade. Bord placeras mot väggen intill plåtskåpet i garderoben och stolarna ska placeras längst in i garderoben.
+Har du hyrt bord och stolar ska de vara avtorkade. Ställ borden mot väggen intill plåtskåpet i garderoben och stolarna längst in i garderoben.
 
 ## Felanmälan
 
-Om något går sönder eller är trasigt, skicka e-post till **styrelsen@asabackvag.se**.
+Har något gått sönder? Mejla [styrelsen@asabackvag.se](mailto:styrelsen@asabackvag.se).

@@ -4,9 +4,9 @@ category: Sophantering
 order: 2
 ---
 
-På **återvinningsstationen** lämnar du gamla tidningar, returpapper, tomglas, förpackningar av glas, plast, metall och kartong. Det går även att lämna småbatterier i röda batteriboxar.
+På **återvinningsstationen** lämnar du tidningar, returpapper och förpackningar av glas, plast, metall och kartong. Småbatterier lägger du i de röda batteriboxarna.
 
-Vi har två närliggande återvinningsstationer:
+Det finns två återvinningsstationer i närheten:
 
 - Åsa Stationsväg 83
 - Hultavägen 8
@@ -15,4 +15,4 @@ På **återvinningscentralen** lämnar du grovsopor och miljöfarligt avfall.
 
 ### ÅVC-kort
 
-Du passerar in till återvinningscentralen med körkort. Det gäller alla vuxna som är folkbokförda i Kungsbacka och man får 15 fria besök per år och per person. För mer information, se Kungsbacka kommuns hemsida.
+Du kommer in på återvinningscentralen med ditt körkort. Det gäller alla vuxna som är folkbokförda i Kungsbacka, och varje person får 15 fria besök per år. Mer information finns på Kungsbacka kommuns webbplats.

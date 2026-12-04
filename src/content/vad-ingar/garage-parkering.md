@@ -1,7 +1,6 @@
 ---
 title: Garage & parkering
-kicker: 'VAD INGÅR I OMRÅDET · 02'
-lede: 'Varje hushåll har en numrerad garageplats och en parkeringsplats med samma nummer. Här är vad som gäller och hur det fungerar i praktiken.'
+lede: 'Varje hushåll har en numrerad garageplats och en parkeringsplats med samma nummer. Här läser du vad som gäller.'
 order: 2
 heroImage: '/images/garage.jpg'
 heroImageAlt: 'Medlemmar byter panel på en av garagelängorna under en arbetsdag'
@@ -19,23 +18,23 @@ sidebar:
 
 ## Garaget
 
-Varje andel har en garageplats som sköts och disponeras av respektive hushåll. Garagen skall användas för bilar och eventuellt som förråd. Enskild medlem får inte bygga om garaget, installera annan el eller isolera taket.
+Varje andel har en garageplats som hushållet själv använder och sköter. Garaget är till för bilar och kan även användas som förråd. Du får inte bygga om garaget, dra in annan el eller isolera taket.
 
-Det finns två nycklar till respektive garageplats och varje hushåll ansvarar själv för överlämning vid ägarbyte och att ersätta eventuellt förlorad nyckel.
+Det finns två nycklar till varje garageplats. Hushållet ansvarar för att lämna över dem vid ägarbyte och för att ersätta en nyckel som har kommit bort.
 
 ## Parkering
 
-Varje andel har en numrerad parkeringsplats, med samma nummer som respektive garageplats. Parkering utanför p-plats är inte tillåten.
+Varje andel har en numrerad parkeringsplats med samma nummer som garageplatsen. Det är inte tillåtet att parkera utanför p-platserna.
 
-Enligt beslut vid årsstämma 2020 har vi avtal om parkeringsbevakning med Parkeringstjänst Väst AB genom så kallat 0-avtal, där samfälligheten har kostnadsfri bevakning mot att intäkterna från eventuella böter går till avtalsparten.
+Sedan årsstämman 2020 har vi ett så kallat 0-avtal om parkeringsbevakning med Parkeringstjänst Väst AB. Bevakningen är gratis för samfälligheten, och intäkterna från eventuella böter går till bolaget.
 
 ## Elbilsladdning
 
-Under 2024 har föreningen genomfört underhålls- och förnyelsearbete avseende elinstallation i garage. Arbetet har omfattat bland annat:
+Under 2024 förnyade föreningen elinstallationen i garagen. Arbetet omfattade bland annat:
 
-- Byte av elledningar
-- Installation av LED-armatur med rörelsevakt
-- Eluttag med timer
-- Elbilsladdare
+- nya elledningar
+- LED-belysning med rörelsevakt
+- eluttag med timer
+- elbilsladdare
 
-För att tillgå laddstation förutsätts att medlem betalar en upplåsningsavgift vilket sker genom en engångsinbetalning eller avbetalning under 12 månader. Instruktioner och prisuppgifter delges i separat informationsbrev.
+För att använda laddstationen betalar du en upplåsningsavgift, antingen på en gång eller uppdelat på 12 månader. Instruktioner och priser får du i ett separat informationsbrev.

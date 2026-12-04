@@ -3,7 +3,6 @@ import '@fontsource/inter/400.css';
 import '@fontsource/inter/500.css';
 import '@fontsource/inter/600.css';
 import '@fontsource/inter/700.css';
-import '@fontsource/inter/900.css';
 
 import '@/styles/tokens.css';
 import '@/styles/base.css';
@@ -25,7 +24,7 @@ const {
 } = Astro.props;
 const fullTitle = title === 'Bäckvägens Samfällighetsförening'
   ? title
-  : `${title} — Bäckvägens Samfällighetsförening`;
+  : `${title} – Bäckvägens Samfällighetsförening`;
 
 // build.format 'file' yields `/kontakt.html`; canonical URLs use `/kontakt`.
 const pathname = Astro.url.pathname.replace(/(\/index)?\.html$/, '') || '/';
@@ -55,7 +54,7 @@ const organization = {
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#0F2A47" />
+    <meta name="theme-color" content="#FFFFFF" />
     <meta name="generator" content={Astro.generator} />
     {description && <meta name="description" content={description} />}
     <link rel="canonical" href={canonical} />

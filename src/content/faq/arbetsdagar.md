@@ -4,6 +4,6 @@ category: Skötsel & underhåll
 order: 3
 ---
 
-Vi har en städdag på våren och en städdag senare på hösten, när löven fallit. Arbetsledare utses efter rullande schema och ansvarar för att sysslor utförs. Hushåll som inte deltar får arbetsuppgifter tilldelade. Utifrån behov kan styrelsen komma att kalla till extra städdagar eller så kallade "byggdagar".
+Vi har en städdag på våren och en på hösten, när löven har fallit. Arbetsledare utses enligt ett rullande schema och ser till att sysslorna blir gjorda. Hushåll som inte deltar får tilldelade arbetsuppgifter. Vid behov kan styrelsen kalla till extra städdagar eller så kallade ”byggdagar”.
 
-Vid arbetsdagarna delas vi in i fem städområden (A–E) enligt fastställd karta.
+På arbetsdagarna delar vi upp oss i fem städområden (A–E) enligt en fastställd karta.

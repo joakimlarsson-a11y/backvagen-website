@@ -12,77 +12,75 @@ const breadcrumbs = [
 
 <ContentPage
   title="Avgifter"
-  lede="Samtliga 47 andelar (hushåll) betalar månadsvis en samfällighetsavgift som beslutas vid årsstämman. Dessutom faktureras en årlig vägavgift separat."
-  kicker="EKONOMI & AVGIFTER"
+  lede="Varje hushåll betalar en månadsavgift till samfälligheten och en årlig vägavgift. Här ser du vad avgifterna täcker och hur du betalar."
   breadcrumbs={breadcrumbs}
   sidebar={true}
 >
   <h2>Samfällighetsavgift</h2>
   <p>
-    Samtliga 47 andelar (hushåll) betalar månadsvis en obligatorisk
-    samfällighetsavgift. Avgiften beslutas vid årsstämman och skall täcka
-    löpande drift samt förnyelse/underhåll. Avgiften är <strong>1 760 kr/månad</strong>
-    till dess att annat beslut fattas vid årsstämman.
+    Alla 47 andelar (hushåll) betalar en obligatorisk samfällighetsavgift varje
+    månad. Avgiften beslutas på årsstämman och ska täcka löpande drift samt
+    förnyelse och underhåll. Just nu är avgiften <strong>1 760 kr/månad</strong>,
+    tills årsstämman beslutar något annat.
   </p>
-  <p>Driftskostnader inkluderar bland annat:</p>
+  <p>Avgiften täcker bland annat:</p>
   <ul>
     <li>Vatten</li>
     <li>Sophämtning</li>
-    <li>Elförbrukning för garage</li>
+    <li>El i garagen</li>
     <li>Gräsklippning</li>
     <li>Räntekostnader</li>
     <li>Försäkringar</li>
-    <li>Tele2 kabel-TV</li>
+    <li>Kabel-TV från Tele2</li>
   </ul>
   <p>
-    Avsättning görs årligen till en underhålls- och förnyelsefond för
-    anläggningens framtida underhåll enligt plan.
+    Varje år sätter vi också av pengar till en underhålls- och förnyelsefond, så
+    att anläggningen kan underhållas enligt plan.
   </p>
 
   <h2>Vägavgift</h2>
   <p>
-    Varje fastighetsägare betalar årsvis en vägavgift till Åsa
-    Samfällighetsförening. Avgiften är för närvarande <strong>1 500 kr</strong> och
-    faktureras separat till respektive hushåll.
+    Varje fastighetsägare betalar en årlig vägavgift till Åsa
+    Samfällighetsförening. Den är för närvarande <strong>1 500 kr/år</strong> och
+    faktureras separat till varje hushåll.
   </p>
 
-  <h2>Avgiftsinbetalning</h2>
+  <h2>Så betalar du</h2>
   <p>
-    Samfällighetsavgiften skall betalas i förskott. Fakturor (med OCR-nummer)
-    skickas ut för 6 månader i taget i förväg så man bara behöver lägga in
-    betalning 2 gånger per år.
+    Samfällighetsavgiften betalas i förskott. Du får en faktura med OCR-nummer
+    för sex månader i taget, så du behöver bara betala två gånger per år.
   </p>
   <p>
-    Fakturan skickas i första hand via e-post. Om du inte har angivit någon
-    e-postadress skickas fakturan istället i pappersformat till din
-    folkbokföringsadress.
+    Fakturan skickas i första hand med e-post. Har du inte lämnat någon
+    e-postadress får du den på papper till din folkbokföringsadress.
   </p>
   <p>
-    Vid betalning, använd alltid det angivna OCR-numret för att din inbetalning
-    ska kunna registreras korrekt.
+    Använd alltid OCR-numret när du betalar, annars kan vi inte registrera din
+    betalning.
   </p>
 
   <Card slot="sidebar" surface="alt" bordered padding="5">
-    <p style="margin-bottom: var(--space-3); font-size: var(--text-xs); letter-spacing: 0.15em; color: var(--color-primary); font-weight: 700; text-transform: uppercase;">Aktuella avgifter</p>
-    <dl style="margin: 0; font-size: var(--text-sm); display: grid; gap: var(--space-4);">
+    <h2 class="box-title">Aktuella avgifter</h2>
+    <dl class="facts">
       <div>
-        <dt style="color: var(--color-text-muted); margin-bottom: var(--space-1);">Samfällighetsavgift</dt>
-        <dd style="margin: 0; font-weight: 900; color: var(--color-primary); font-size: var(--text-xl); letter-spacing: -0.01em;">1 760 kr<span style="font-size: var(--text-xs); font-weight: 600;"> / månad</span></dd>
+        <dt>Samfällighetsavgift</dt>
+        <dd>1 760 kr/månad</dd>
       </div>
       <div>
-        <dt style="color: var(--color-text-muted); margin-bottom: var(--space-1);">Vägavgift</dt>
-        <dd style="margin: 0; font-weight: 900; color: var(--color-primary); font-size: var(--text-xl); letter-spacing: -0.01em;">1 500 kr<span style="font-size: var(--text-xs); font-weight: 600;"> / år</span></dd>
+        <dt>Vägavgift</dt>
+        <dd>1 500 kr/år</dd>
       </div>
     </dl>
   </Card>
 
   <Card slot="sidebar" surface="alt" bordered padding="5">
-    <p style="margin-bottom: var(--space-3); font-size: var(--text-xs); letter-spacing: 0.15em; color: var(--color-primary); font-weight: 700; text-transform: uppercase;">Frågor om fakturor?</p>
-    <p style="font-size: var(--text-sm); color: var(--color-text-muted); margin-bottom: var(--space-3);">
-      Kontakta styrelsen om du saknar faktura eller behöver ändra betalningsuppgifter:
+    <h2 class="box-title">Frågor om fakturor?</h2>
+    <p class="box-text">
+      Mejla kassören om du saknar en faktura eller behöver ändra dina
+      betalningsuppgifter.
     </p>
-    <p style="margin: 0;">
-      <a href="mailto:kassor@asabackvag.se" style="font-weight: 700;">kassor@asabackvag.se</a>
+    <p class="box-link">
+      <a href="mailto:kassor@asabackvag.se">kassor@asabackvag.se</a>
     </p>
   </Card>
 </ContentPage>

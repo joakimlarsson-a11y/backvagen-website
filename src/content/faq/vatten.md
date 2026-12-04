@@ -4,10 +4,12 @@ category: Vatten & ledningar
 order: 5
 ---
 
-Samfälligheten förvaltar ledningsnätet för vatten och avlopp. Omfattningen av nätet sträcker sig från kommunens förbindelsepunkter till respektive bostadshus bottenplattas överkant.
+Samfälligheten förvaltar ledningsnätet för vatten och avlopp. Nätet sträcker sig från kommunens förbindelsepunkter fram till överkanten av varje hus bottenplatta.
 
-Då vattenförsörjningen är gemensam, ansvarar vi tillsammans för att hålla förbrukningen så låg som möjligt. Det gäller i synnerhet vid bevattning, underhålls- och biltvätt.
+Eftersom vi delar på vattnet ansvarar vi tillsammans för att hålla förbrukningen så låg som möjligt. Det gäller särskilt när du vattnar eller tvättar hus och bil.
 
 ### Pool eller extra bevattning
 
-Hushåll med pool ska göra separat inbetalning till samfälligheten för det vatten som går åt till att fylla poolen. Samma princip gäller vid extraordinär bevattning, exempelvis vid byggnadsarbeten eller nyetablering av växter eller gräsmatta. Varje medlem ansvarar för att meddela extra åtgång av vatten, genom att ta kontakt med ordföranden eller e-post: **styrelsen@asabackvag.se**.
+Har du pool betalar du separat till samfälligheten för vattnet som går åt till att fylla den. Detsamma gäller om du använder mycket extra vatten, till exempel vid byggarbeten eller när du anlägger ny gräsmatta eller planterar.
+
+Du ansvarar själv för att meddela extra vattenförbrukning. Kontakta ordföranden eller mejla [styrelsen@asabackvag.se](mailto:styrelsen@asabackvag.se).
